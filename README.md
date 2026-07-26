@@ -313,6 +313,7 @@
 | **AIME 2025** | Competition math | Pass@1 | ![Olympiad](https://img.shields.io/badge/Olympiad-black?style=flat-square) |
 | **HumanEval+** | Code generation | Pass@k | ![Hard](https://img.shields.io/badge/Hard-red?style=flat-square) |
 | **SWE-bench** | Software engineering | % resolved | ![Very Hard](https://img.shields.io/badge/Very%20Hard-darkred?style=flat-square) |
+| **[ClawBench](https://claw-bench.com/)** | Browser agents | Task success | ![Hard](https://img.shields.io/badge/Hard-red?style=flat-square) |
 | **GPQA Diamond** | Graduate-level QA | Accuracy | ![Expert](https://img.shields.io/badge/Expert-purple?style=flat-square) |
 | **BIG-Bench Hard** | Diverse reasoning | Accuracy | ![Hard](https://img.shields.io/badge/Hard-red?style=flat-square) |
 | **HellaSwag** | Common sense | Accuracy | ![Medium](https://img.shields.io/badge/Medium-yellow?style=flat-square) |
